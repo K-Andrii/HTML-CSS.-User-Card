@@ -14,10 +14,30 @@ li{
 
 .user-card{
     width: 400px;
-    margin: auto;
+    margin: 40px auto;
     border: 2px solid black;
     border-radius: 10px;
 }
+
+p, h4{
+    letter-spacing: 0.4px;
+}
+
+/*head*/
+header{
+    padding: 24px 0 8px;
+}
+
+.location{
+    text-align: center;
+    color: gray;
+    font-size: 12px;
+}
+
+header i{
+    margin: 0 4px;
+}
+
 
 /*main*/
 main{
@@ -25,13 +45,7 @@ main{
     align-items: center;
     text-align: center;
     flex-direction: column;
-    padding: 24px 60px 0;
-}
-
-.location{
-    align-items: center;
-    color: gray;
-    font-size: 12px;
+    padding: 0 60px 0;
 }
 
 h4{
@@ -48,15 +62,15 @@ h4{
     width: 180px;
     height: 180px;
     object-fit: cover;
-}
-
-.img-container{
-    margin: 16px 0;
+    padding: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
 }
 
 button{
     border: none;
     color: white;
+    font-weight: bold;
     background-color: #54a1ff;
     border-radius: 8px;
     padding: 12px 32px;
@@ -64,11 +78,12 @@ button{
     margin: 28px 0 18px;
 }
 
+
 /*footer*/
 footer{
     display: flex;
     font-size: 12px;
-    background-color: #2b2b5c;
+    background-color: #2c3247;
     color: white;
 }
 
@@ -80,13 +95,26 @@ footer img{
 footer .footer-item{
     padding: 24px;
     display: flex;
-    gap: 16px;
+    gap: 12px;
+    flex: 1;
+    border-right: 2px solid rgba(255, 255, 255, 0.1);
 }
+
+
 
 footer .footer-item p{
     text-align: center;
 }
 
 footer .p-item{
-    color: #8f3737;
+    color: #934a4a;
+}
+
+footer i{
+    color: #934a4a;
+    font-size: 24px;
+}
+
+footer .footer-item:last-child{
+    border-right: none;
 }
